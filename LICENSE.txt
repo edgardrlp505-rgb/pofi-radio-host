@@ -1,0 +1,6 @@
+POFI License Note
+Copyright (c) 2026 Cyclone / DJ LOPZY - POFI STUDIO.
+All rights reserved. Buyers may deploy and use these agents for their own
+projects. Redistribution or resale of the source requires written permission.
+Agents give plans, presets and steps; they do not process audio, render
+video/3D, or control devices without the buyer's own integration.

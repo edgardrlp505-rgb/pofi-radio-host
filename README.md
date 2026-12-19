@@ -2,7 +2,7 @@
 
 Autonomous radio host agents. The host never spoils the surprise track.
 
-Part of the POFI ecosystem by Cyclone / DJ LOPZY. One ecosystem for DJ, producer and radio.
+Part of the POFI ecosystem by POFI STUDIO / DJ LOPZY. One ecosystem for DJ, producer and radio.
 
 ## Agents
 
